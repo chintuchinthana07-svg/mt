@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elderly Life - All Time Guider</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Global Background -->
+<div class="background"></div>
+
+<!-- Welcome Screen -->
+<div class="container" id="welcomeScreen">
+    <h1>Elderly Life - All Time Guider</h1>
+    <p>
+        Your trusted companion for a safer, healthier, and more independent life. 
+        This platform is designed to support daily routines, provide emergency assistance, 
+        and keep you engaged with meaningful activities.
+    </p>
+    <button id="nextBtn">Next</button>
+</div>
+
+<!-- Category Screen -->
+<div class="container categories" id="categoryScreen">
+    <h1>Choose a Service</h1>
+    <div class="card" onclick="showSubMenu('reminder')">
+        <h2>⏰ Reminder System</h2>
+        <p>Manage medications, appointments, and daily routines.</p>
+    </div>
+
+    <div class="card">
+        <h2>🚨 Emergency System</h2>
+        <p>Quick alerts and instant help in critical situations.</p>
+    </div>
+
+    <div class="card">
+        <h2>😊 Mood & Activity Engagement</h2>
+        <p>Stay mentally active and emotionally balanced with guided activities.</p>
+    </div>
+</div>
+
+<!-- Reminder Sub-Menu -->
+<div class="container categories" id="reminderMenu">
+    <h1>Reminder Options</h1>
+    <div class="card" onclick="showMedicineReminder()">1️⃣ Medicine Reminders</div>
+    <div class="card">2️⃣ Scan Prescription</div>
+    <div class="card">3️⃣ Daily Routine Reminders</div>
+    <button class="backBtn" onclick="backToCategories()">Back</button>
+</div>
+
+<!-- Medicine Reminder Screen -->
+<div class="container categories" id="medicineReminder">
+    <h2>AI Medicine Assistant</h2>
+    <input type="text" id="name" placeholder="Medicine Name">
+    <input type="text" id="dose" placeholder="Dose (ex: 1 tablet)">
+    <input type="time" id="time">
+    <input type="file" id="imageUpload" accept="image/*">
+    <button id="addMedicineBtn">Add Reminder</button>
+    <h3 id="status"></h3>
+    <div id="reminderImage"></div>
+    <button class="backBtn" onclick="backToReminderMenu()">Back</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
